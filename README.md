@@ -45,4 +45,4 @@ Trainable parameters were 11,392 at every size. With ε = 0.5 points the rule se
 
 ## Credits
 
-The retraining recipe follows the authors' public notebooks (Hore et al.). NSL-KDD: Tavallaee et al., CISDA 2009. No licence has been chosen yet; add one before sharing publicly.
+The retraining recipe follows the authors' public notebooks (Hore et al.). NSL-KDD: Tavallaee et al., CISDA 2009.
