@@ -10,7 +10,7 @@ Code for a small study of one open point in **Deep ResNIDS** (Hore et al., *Comp
 | Folder | What it holds |
 |---|---|
 | `pilot_nsl_kdd/` | The pilot that produced the reported numbers. Runs on the public NSL-KDD data with a small dense network. |
-| `authors_data/` | `sample_size_study.py`, the same study written for the authors' packet-level data and Stage 1 model. **Not run on the real data**: only tested on synthetic files, because the authors' Google Drive data could not be reached. |
+| `authors_data/` | `sample_size_study.py`, the same study written for the authors' packet-level data and Stage 1 model. **Not run on the real data**: only tested on synthetic files|
 | `results/` | Raw and averaged output of the pilot (10 repeats per size) and the plot. |
 | `figures/` | Script that draws the framework and flowchart figures used in the paper. |
 
