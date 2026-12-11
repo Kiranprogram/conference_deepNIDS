@@ -1,0 +1,7 @@
+__pycache__/
+*.keras
+*.h5
+*.pyc
+NSL-KDD-Dataset/
+out/
+fig/
